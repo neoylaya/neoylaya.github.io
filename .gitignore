@@ -1,0 +1,10 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# The résumé PDF has a phone number and street address.
+# Remove this line only after adding a public-safe version.
+assets/Josh_Neo_Ylaya_Resume.pdf
