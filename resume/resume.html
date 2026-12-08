@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Josh Neo A. Ylaya | Résumé</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --ink: #1d1d1d; --blue: #1f4e6e; --muted: #5d6b78; --side: #edf2f6; --rule: #b7c6d3; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Lato", Arial, sans-serif; color: var(--ink); font-size: 10.4pt; line-height: 1.38;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+  .page { width: 210mm; height: 297mm; display: grid; grid-template-columns: 67mm 1fr; overflow: hidden; }
+
+  /* Sidebar */
+  .side { background: var(--side); padding: 11mm 7mm 6mm 8.5mm; }
+  .photo { width: 34mm; height: 34mm; margin: 0 auto 5.5mm; border: 1px solid #cdd8e2; padding: 1px; background: #fff; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .side h2 { font-family: "Lora", Georgia, serif; color: var(--blue); font-size: 11.6pt; letter-spacing: .09em;
+             margin: 0 0 2.4mm; padding-bottom: 1.6mm; position: relative; }
+  .side h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 7mm; height: 2px; background: var(--blue); }
+  .side section { margin-bottom: 4.2mm; }
+  .side dl { margin: 0; }
+  .side dt { font-weight: 700; font-size: 8.8pt; margin-top: 1.6mm; }
+  .side dt:first-child { margin-top: 0; }
+  .side dd { margin: .2mm 0 0; font-size: 9.8pt; }
+  .side dd a { color: var(--blue); }
+  .edu strong { display: block; }
+  .edu .dim { color: var(--muted); }
+  .soft { margin: 0; font-size: 9.8pt; line-height: 1.55; }
+
+  /* Main */
+  .main { padding: 13mm 11mm 10mm 11mm; }
+  h1 { font-family: "Lora", Georgia, serif; color: var(--blue); font-size: 28pt; margin: 0; line-height: 1.1; }
+  .tagline { color: var(--muted); font-size: 11.4pt; margin: 1.5mm 0 0; }
+  .main h2 { font-family: "Lora", Georgia, serif; color: var(--blue); font-size: 13pt; letter-spacing: .1em;
+             margin: 8mm 0 3mm; display: flex; align-items: center; gap: 3mm; }
+  .main h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+  .item { margin-bottom: 4.4mm; }
+  .item h3 { font-size: 10.8pt; margin: 0; }
+  .meta { font-size: 9.6pt; margin: .6mm 0 1.2mm; color: var(--muted); font-style: italic; }
+  .meta b { color: var(--blue); font-weight: 400; font-style: normal; }
+  .main ul { margin: 0; padding: 0 0 0 4.5mm; }
+  .main li { margin: .7mm 0; }
+</style>
+</head>
+<body>
+<div class="page">
+  <aside class="side">
+    <div class="photo"><img src="../assets/profile-print.jpg" alt=""></div>
+
+    <section>
+      <h2>CONTACT</h2>
+      <dl>
+        <dt>Phone</dt><dd>09291641027</dd>
+        <dt>Email</dt><dd><a href="mailto:joshneoylaya@gmail.com">joshneoylaya@gmail.com</a></dd>
+        <dt>Address</dt><dd>105-Y Cabantan St., Bo. Luz,<br>Cebu City</dd>
+        <dt>Portfolio</dt><dd><a href="https://neoylaya.github.io">neoylaya.github.io</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/neoylaya">github.com/neoylaya</a></dd>
+      </dl>
+    </section>
+
+    <section class="edu">
+      <h2>EDUCATION</h2>
+      <strong>BS Information Technology</strong>
+      University of Cebu<br>
+      Section BSIT-4A<br>
+      <span class="dim">2023 – Present</span>
+    </section>
+
+    <section>
+      <h2>TECHNICAL SKILLS</h2>
+      <dl>
+        <dt>Languages</dt><dd>JavaScript, TypeScript, Python, Java, HTML, CSS, SQL</dd>
+        <dt>Frameworks</dt><dd>Node.js, Express.js, Flask, Bootstrap</dd>
+        <dt>Databases</dt><dd>MySQL, SQLite, Firebase Firestore, Sequelize ORM</dd>
+        <dt>IoT &amp; Hardware</dt><dd>Arduino, ESP32 microcontrollers</dd>
+        <dt>Tools</dt><dd>Git &amp; GitHub, VS Code, Microsoft Excel</dd>
+        <dt>Concepts</dt><dd>Database design (ERD), REST APIs, JWT authentication, role-based access control</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>SOFT SKILLS</h2>
+      <p class="soft">Attention&nbsp;to&nbsp;detail &middot; Record&nbsp;keeping &middot; Organization &middot; Teamwork &middot; Time&nbsp;management &middot; Willingness&nbsp;to&nbsp;learn</p>
+    </section>
+  </aside>
+
+  <main class="main">
+    <h1>Josh Neo A. Ylaya</h1>
+    <p class="tagline">BSIT Student · Web &amp; Database Development</p>
+
+    <h2>EXPERIENCE</h2>
+    <div class="item">
+      <h3>Inventory Staff</h3>
+      <p class="meta"><b>Miss KittyMae Jewels</b> · 2023 – 2024</p>
+      <ul>
+        <li>Recorded and updated jewelry stock levels in Microsoft Excel.</li>
+        <li>Conducted regular stock counts and matched physical counts against inventory records.</li>
+        <li>Logged incoming deliveries and outgoing items, and organized items by category for easier tracking.</li>
+        <li>Helped prepare simple inventory reports for the store's management.</li>
+      </ul>
+    </div>
+
+    <h2>PROJECTS</h2>
+    <div class="item">
+      <h3>Alisto – Elder-Safety Monitoring System</h3>
+      <p class="meta"><b>Database Designer, Capstone Team</b> · 2026 · Python (Flask), Firebase Firestore, Flutter</p>
+      <ul>
+        <li>Designed the database for a system that handles device location tracking, distress detection, emergency alerts and medication reminders.</li>
+        <li>Modeled 12 core entities, then extended the schema with role-based access control and status history tables after the panel defense.</li>
+        <li>Supported the team's move of the database from SQLite to Firebase Firestore.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <h3>Plantopia – Plant E-Commerce Website</h3>
+      <p class="meta"><b>Team Member</b> · 2026 · C#, ASP.NET Core MVC, Entity Framework Core, SQL Server</p>
+      <ul><li>Worked with the team to develop an online plant shop featuring user accounts, product categories and catalog pages.</li></ul>
+    </div>
+    <div class="item">
+      <h3>TypeScript CRUD API</h3>
+      <p class="meta"><b>Individual Project</b> · 2026 · Node.js, TypeScript, Express, MySQL, Sequelize, Joi</p>
+      <ul><li>Built a typed REST API for user management with request validation and JWT authentication.</li></ul>
+    </div>
+    <div class="item">
+      <h3>Role-Based Authentication Backend</h3>
+      <p class="meta"><b>Individual Project</b> · 2026 · Node.js, Express, JWT, bcrypt</p>
+      <ul><li>Built a REST API with user registration, login, hashed passwords and admin-only protected routes.</li></ul>
+    </div>
+    <div class="item">
+      <h3>Full-Stack Role-Based SPA Prototype</h3>
+      <p class="meta"><b>Individual Project</b> · 2026 · HTML, CSS, JavaScript</p>
+      <ul><li>Built a single-page app with role-based views using only frontend technologies.</li></ul>
+    </div>
+  </main>
+</div>
+</body>
+</html>
