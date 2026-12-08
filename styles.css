@@ -335,6 +335,10 @@ svg .fill { fill: currentColor; stroke: none; }
   }
   .nav__links.is-open { transform: none; opacity: 1; visibility: visible; }
   .nav__links a { padding: 12px 14px; }
+  /* Bigger touch targets for small text links (about 44px tall) */
+  .card__link, .more a, .socials a, .footer a { padding-block: 10px; }
+  .card__links { row-gap: 0; }
+  .card .card__note { margin-top: 2px; }
   .container { padding: 0 16px; }
   .hero { padding: 48px 0 88px; }
   .section { padding: 72px 0; }
